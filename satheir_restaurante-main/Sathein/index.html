@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Grazielle de Jesus">
+    <meta name="description" content="Restaurante de culinária Árabe">
+    <title>Sathein Cultura Árabe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/styles/style.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <img src="./img/logo.png" alt="Logo Restaurante Sathein" class="logo">
+        
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <a href="#contato" class="btn-primary">Reservar Mesa</a>
+    </header>
+
+    <main>
+        <div class="main-content">
+            <h1>O calor da <br/><span class="text-h1">Hospitalidade Árabe</span> <br/>sob o brilho do <span class="destaque-ouro">ouro</span> <br/> e da safira.</h1>
+            
+            <p>No <span class="destaque-nome">Al-Qamar</span>, cada receita celebra séculos de história entre o Levante e o Mediterrâneo. Especiarias raras, cortes preparados na brasa e a generosidade de uma mesa farta para compartilhar.</p>
+            
+            <div class="hero-buttons">
+                <a href="#cardapio" class="btn-primary">Descobrir cardápio</a>
+                <a href="#sobre" class="btn-secondary">Nossa Tradição</a>
+            </div>
+        </div>
+
+        <div class="hero-image-box">
+            <img src="./img/kabsa.png" alt="Prato Kabsa" class="hero-photo">
+            
+            <div class="dish-card">
+                <h2>KABSA:</h2>
+                <p>O Kabsa é o prato nacional da Arábia Saudita, feito com arroz basmati cozido em um caldo de especiarias como cardamomo, canela e açafrão, servido sob carnes assadas como frango ou cordeiro.</p>
+            </div>
+        </div>
+    </main>
+
+    <section id="sobre" class="tradicao-section">
+        <h2>TRADIÇÃO DO ORIENTE MÉDIO & MEDITERRÂNEO</h2>
+        
+        <div class="divisor-ouro"></div>
+
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-number">+25</span>
+                <p class="stat-label">Especiarias Importadas</p>
+            </div>
+
+            <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <p class="stat-label">Pães assados na hora</p>
+            </div>
+
+            <div class="stat-item">
+                <span class="stat-number">4.9</span>
+                <p class="stat-label">Excelência gastronômica</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="cardapio-section">
+        <span class="subtitle-verde">SABORES IMPERIAIS</span>
+        <h2>CARDÁPIO EM DESTAQUE</h2>
+        <p class="cardapio-desc">
+            PRATOS EMBLEMÁTICOS PREPARADOS ARTESANALMENTE<br>
+            COM AZEITE EXTRAVIRGEM MEDITERRÂNEO, TAHINE DE<br>
+            GERGELIM TORRADO E ESPECIARIAS AROMÁTICAS.
+        </p>
+
+        <div class="cards-grid">
+            <!-- Card 1 -->
+            <article class="prato-card">
+                <img src="./img/mix-mezzes.png" alt="Mix de Mezzes Imperiais" class="prato-img">
+                <div class="prato-body">
+                    <div class="prato-header">
+                        <h3>MIX DE MEZZES IMPERIAIS</h3>
+                        <span class="prato-preco">R$ 94,00</span>
+                    </div>
+                    <p class="prato-desc">
+                        Seleção de homus cremoso com grão-de-bico e páprica defumada, babaganuche assado na brasa, labneh com zaatar e cestinha de pães pita quentes.
+                    </p>
+                </div>
+                <div class="prato-footer">
+                    <span>Serve 2 pessoas</span>
+                    <span>Entrada Clássica</span>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="prato-card">
+                <img src="./img/cordeiro.png" alt="Cordeiro ao Açafrão & Amêndoas" class="prato-img">
+                <div class="prato-body">
+                    <div class="prato-header">
+                        <h3>CORDEIRO AO AÇAFRÃO & AMÊNDOAS</h3>
+                        <span class="prato-preco">R$ 146,00</span>
+                    </div>
+                    <p class="prato-desc">
+                        Paleta de cordeiro assada por 6 horas em redução de açafrão, canela e melaço de romã, acompanhada de cuscuz marroquino com amêndoas douradas.
+                    </p>
+                </div>
+                <div class="prato-footer">
+                    <span>Prato Principal</span>
+                    <span>Receita Real</span>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="prato-card">
+                <img src="./img/kafta.png" alt="Kafta Real com Molho de Tahine" class="prato-img">
+                <div class="prato-body">
+                    <div class="prato-header">
+                        <h3>KAFTA REAL COM MOLHO DE TAHINE</h3>
+                        <span class="prato-preco">R$ 112,00</span>
+                    </div>
+                    <p class="prato-desc">
+                        Espetos artesanais de carne bovina e cordeiro temperados com salsinha, hortelã fresca e pimenta síria, servidos sobre molho cítrico de tahine e pinoli.
+                    </p>
+                </div>
+                <div class="prato-footer">
+                    <span>Grelhado no carvão</span>
+                    <span>Acompanha Tabule</span>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="prato-card">
+                <img src="./img/baklava.png" alt="Baklava de Pistache & Rosas" class="prato-img">
+                <div class="prato-body">
+                    <div class="prato-header">
+                        <h3>BAKLAVA DE PISTACHE & ROSAS</h3>
+                        <span class="prato-preco">R$ 42,00</span>
+                    </div>
+                    <p class="prato-desc">
+                        Camadas crocantes de massa filo pinceladas com manteiga clarificada, recheadas com pistaches iranianos tostados e calda aromática de flor de laranjeira.
+                    </p>
+                </div>
+                <div class="prato-footer">
+                    <span>3 Unidades</span>
+                    <span>Chá de Hortelã</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="sobre" class="historia-section">
+    <div class="historia-container">
+        
+        
+        <div class="historia-image-box">
+            <img src="./img/img_salao.png" alt="Salão do restaurante Sathein" class="historia-photo">
+            
+           <div class="quote-card">
+    <p class="quote-text">
+        “NA CULTURA ÁRABE, RECEBER UM CONVIDADO À MESA É OFERECER O MELHOR DA NOSSA CASA E DO NOSSO CORAÇÃO.”
+    </p>
+    <span class="quote-author">— Chef Tariq Al-Mansoor, Fundador</span>
+            </div>
+        </div>
+
+        
+        <div class="historia-content">
+            <h2>ONDE O AZUL DO MEDITERRÂNEO ENCONTRA O CALOR DAS ESPECIARIAS.</h2>
+
+            <div class="historia-textos">
+                <p>
+                    SATHEIN SIMBOLIZA O BRILHO E O REFÚGIO DAS ANTIGAS CARAVANAS SOB O CÉU DO DESERTO — UM LUGAR ONDE HISTÓRIAS ERAM TROCADAS AO REDOR DE BANQUETES FARTOS E PERFUMADOS. TRAZEMOS ESSA HERANÇA VIVA PARA O PRESENTE POR MEIO DE UMA CULINÁRIA AUTORAL E SOFISTICADA.
+                </p>
+                <p>
+                    EM NOSSA COZINHA, A DELICADEZA DO MEDITERRÂNEO ENCONTRA A ALMA VIBRANTE DOS TEMPEROS ÁRABES, CERCADA POR ARCOS, LUZES E TEXTURAS QUE TRANSPORTAM VOCÊ DIRETAMENTE PARA A ELEGÂNCIA DE PALÁCIOS HISTÓRICOS.
+                </p>
+            </div>
+
+            
+            <div class="historia-cards">
+                <div class="info-box">
+                    <h3>ESPECIARIAS NOBRES</h3>
+                    <p>Açafrão, sumagre, cardamomo e zaatar selecionados na origem.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>HOSPITALIDADE CALOROSA</h3>
+                    <p>Serviço atencioso inspirado na tradição milenar de bem receber.</p>
+                </div>
+            </div>
+
+            
+            <a href="#contato" class="btn-vinho">Visite Nossa Casa</a>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contato" class="footer-section">
+    <div class="footer-container">
+        
+      
+        <div class="footer-col-left">
+            <div class="footer-brand">
+                <img src="./img/logo.png" alt="Logo Restaurante Sathein" class="footer-logo">
+                <div class="footer-brand-text">
+    <span class="brand-title">Sathein</span>
+    <span class="brand-subtitle">Culinaria Árabe</span>
+</div>
+                <p class="footer-desc">
+                    Alta gastronomia árabe e<br>
+                    mediterrânea. Tradição, sofisticação<br>
+                    e o calor de uma hospitalidade<br>
+                    inesquecível.
+                </p>
+            </div>
+
+            <div class="footer-block">
+                <h3>ENDEREÇO</h3>
+                <p>Alameda Lorena, 1420</p>
+                <p>Jardins — São Paulo, SP</p>
+                <p>CEP 01424-001</p>
+                <p>Estacionamento com manobrista</p>
+            </div>
+        </div>
+
+       
+        <div class="footer-col-right">
+            <div class="footer-block">
+                <h3>HORÁRIOS</h3>
+                <p>Terça a Quinta: 12h às 15h30 | 19h às 23h</p>
+                <p>Sexta e Sábado: 12h às 00h</p>
+                <p>Domingo: 12h às 18h</p>
+                <p>Segunda-feira: Fechado</p>
+            </div>
+
+            <div class="footer-block">
+                <h3>CONTATO & REDES</h3>
+                <p><a href="tel:+551130824410">(11) 3082-4410</a></p>
+                <p><a href="mailto:culinariaarabe@sathein.com.br">culinariaarabe@sathein.com.br</a></p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
